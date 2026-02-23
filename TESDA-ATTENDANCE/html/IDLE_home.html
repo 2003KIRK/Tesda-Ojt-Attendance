@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TESDA Attendance System</title>
+  <link rel="stylesheet" href="../css/first_style.css">
+  <style>
+    /* Additional inline styles for better transitions */
+    .hidden {
+      display: none !important;
+    }
+    
+    #idleScreen {
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Idle Screen -->
+  <div id="idleScreen">
+    <img src="../Assets/Tesdadlsulogo.jpg" alt="TESDA Logo" class="logo">
+    <p>Click anywhere to continue</p>
+  </div>
+
+  <!-- Login + Register Screen -->
+  <div id="loginScreen" class="hidden">
+    <div class="auth-wrapper">
+
+     <!-- Login Form -->
+<div class="form-container login-view">
+    <img src="../Assets/Tesdadlsulogo.jpg" alt="TESDA Logo" class="logo">
+    <h2>Login</h2>
+    <form>
+        <input type="email" name="email" placeholder="Email" required>  <!-- Changed from username to email -->
+        <input type="password" name="password" placeholder="Password" required>
+        <button type="submit">Login</button>
+        <p>Don't have an account? <span class="register-trigger">Register</span></p>
+    </form>
+</div>
+
+      <!-- Register Form -->
+      <div class="form-container register-view hidden">
+        <!-- Back Arrow -->
+        <span class="back-arrow login-trigger">&#8592;</span>
+
+        <img src="../Assets/Tesdadlsulogo.jpg" alt="TESDA Logo" class="logo">
+        <h2>Register</h2>
+        <form>
+          <input type="text" placeholder="Full Name" required>
+
+          <!-- Advisor Dropdown -->
+          <select name="advisor" required>
+            <option value="" disabled selected>Select Advisor</option>
+            <option value="sir_carlo">Sir Carlo</option>
+            <option value="sir_mike">Sir Mike</option>
+            <option value="maam_anne">Ma'am Anne</option>
+          </select>
+
+          <!-- Position Dropdown -->
+          <select name="position" required>
+            <option value="" disabled selected>Select Position</option>
+            <option value="graphic_designer">Graphic Designer</option>
+            <option value="developer">Developer</option>
+            <option value="analyst">Analyst</option>
+          </select>
+
+          <!-- School Dropdown -->
+          <select name="school" required>
+            <option value="" disabled selected>Select School</option>
+            <option value="kld">Kolehiyo ng Lungsod ng Dasmarinas</option>
+            <option value="dlsu">De La Salle University</option>
+            <option value="up">University of the Philippines</option>
+          </select>
+
+          <input type="email" placeholder="Email" required>
+          <input type="password" placeholder="Password" required>
+          <button type="submit">Submit</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="../Javascript/first.js"></script>
+</body>
+</html>

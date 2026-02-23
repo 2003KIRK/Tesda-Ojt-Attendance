@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OJT Record · User Dashboard</title>
+    <!-- Font Awesome 6 for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- Link to external CSS -->
+    <link rel="stylesheet" href="../css/Homepagedesign.css">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Header -->
+        <div class="top-bar">
+            <div class="logo-container">
+                <img src="../Assets/Tesdadlsulogo.jpg" alt="DLSU-D TESDA Logo" 
+                     onerror="this.onerror=null; this.src='https://via.placeholder.com/60x60/1e4a2f/ffffff?text=DLSU'">
+                <div class="title-section">
+                    <h1>OJT RECORD MANAGEMENT SYSTEM</h1>
+                    <div class="subhead">
+                        <i class="fas fa-university"></i> TESDA Students - De La Salle University-Dasmariñas
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Welcome Message -->
+        <div class="welcome-container">
+            <div class="welcome-message">
+                <i class="fas fa-hand-wave"></i> Welcome, <span id="username-display">Loading...</span>
+            </div>
+        </div>
+
+        <!-- Main Content with Sidebar -->
+        <div class="content-panel">
+            <!-- Sidebar Navigation -->
+            <div class="sidebar">
+                <div class="user-profile-mini">
+                    <i class="fas fa-user-circle"></i>
+                    <span id="sidebar-username">Loading...</span>
+                </div>
+                <ul>
+                    <li class="active" data-page="home">
+                        <i class="fas fa-home"></i> Home
+                    </li>
+                    <li data-page="profile">
+                        <i class="fas fa-id-card"></i> Profile
+                    </li>
+                    <li data-page="attendance">
+                        <i class="fas fa-calendar-check"></i> Attendance
+                    </li>
+                    <li data-page="timelogs">
+                        <i class="fas fa-clock"></i> Time Logs
+                    </li>
+                    <li data-page="activities">
+                        <i class="fas fa-tasks"></i> OJT Activities
+                    </li>
+                    <li data-page="reports">
+                        <i class="fas fa-file-alt"></i> Reports
+                    </li>
+                    <li class="logout-item" data-page="logout">
+                        <i class="fas fa-sign-out-alt"></i> Logout
+                    </li>
+                </ul>
+            </div>
+
+            <!-- Main Dashboard Content -->
+            <div class="main-content">
+                <!-- Username Dashboard Title -->
+                <div class="dashboard-title">
+                    <h2 id="dashboard-title">Loading..., Dashboard</h2>
+                </div>
+
+                <!-- OJT Summary Cards - Now with IDs for dynamic updates -->
+                <div class="summary-row">
+                    <div class="summary-card">
+                        <div class="label">Required Hours</div>
+                        <div class="hours" id="required-hours">0 <small>hrs</small></div>
+                    </div>
+                    <div class="summary-card">
+                        <div class="label">Completed Hours</div>
+                        <div class="hours" id="completed-hours">0 <small>hrs</small></div>
+                    </div>
+                    <div class="summary-card">
+                        <div class="label">Remaining Hours</div>
+                        <div class="hours" id="remaining-hours">0 <small>hrs</small></div>
+                    </div>
+                </div>
+
+                <!-- Quick Action Section -->
+                <div class="quick-action-section">
+                    <div class="quick-title">
+                        <i class="fas fa-bolt"></i> Quick Action
+                    </div>
+                    <div class="quick-checkboxes" id="quick-actions">
+                        <!-- Will be populated dynamically -->
+                        <label class="checkbox-item">
+                            <input type="checkbox"> Loading...
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Recent Records Table -->
+                <div class="recent-header">
+                    <h3><i class="far fa-list-alt"></i> Recent Records</h3>
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Date</th>
+                            <th>Record Type</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="recent-records">
+                        <!-- Will be populated dynamically -->
+                        <tr>
+                            <td colspan="3" style="text-align: center;">Loading records...</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <!-- Bottom Bar with ENG, US, Time, Date -->
+        <div class="bottom-bar">
+            <div class="bottom-bar-left">
+                <span class="lang-item active">ENG</span>
+                <span class="lang-item">US</span>
+            </div>
+            <div class="bottom-bar-right">
+                <span class="time-display"><i class="far fa-clock"></i> <span id="live-time">5:57 pm</span></span>
+                <span class="date-display"><i class="far fa-calendar-alt"></i> <span id="live-date">23/02/2026</span></span>
+            </div>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="../Javascript/Homepage.js"></script>
+</body>
+</html>
